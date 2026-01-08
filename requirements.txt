@@ -1,0 +1,12 @@
+# Active Insurance - AI Safety Platform Requirements
+# =============================================
+# Install with: pip install -r requirements.txt
+# Run with: streamlit run app.py
+
+streamlit>=1.28.0
+ultralytics>=8.3.0  # YOLOv11 support
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+plotly>=5.0.0
